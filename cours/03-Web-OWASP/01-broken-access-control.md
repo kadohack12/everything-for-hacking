@@ -193,7 +193,8 @@ La version corrigée (`HARDENED=1`, port 5002) répond différemment sur les mê
 
 ```bash
 curl -s -i -b /tmp/c2.txt http://127.0.0.1:5002/invoice/2
-curl -s -i -b 'role=admin; session=...' http://127.0.0.1:5002/admin
+curl -s -i -b 'role=admin; session=eyJ1aWQiOjF9.aw416g.EzHu8xxfEstQgS5MbN8DdkU7P9k' \
+     http://127.0.0.1:5002/admin
 ```
 
 ```text
@@ -418,7 +419,8 @@ Le compte 1 est `user` en base : seul le cookie a changé.
 HARDENED=1 PORT=5002 python3 app.py &
 curl -s -c /tmp/c2.txt -d 'user=alice&pw=alice123' http://127.0.0.1:5002/login >/dev/null
 curl -s -i -b /tmp/c2.txt http://127.0.0.1:5002/invoice/2 | sed -n '1p;/^{/p'
-curl -s -i -b 'role=admin; session=...' http://127.0.0.1:5002/admin | sed -n '1p;/^{/p'
+curl -s -i -b 'role=admin; session=eyJ1aWQiOjF9.aw416g.EzHu8xxfEstQgS5MbN8DdkU7P9k' \
+     http://127.0.0.1:5002/admin | sed -n '1p;/^{/p'
 ```
 
 ```text
