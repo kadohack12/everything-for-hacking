@@ -16,9 +16,9 @@ dans un lab, puis proposer la contre-mesure côté code et côté configuration.
 
 | # | Catégorie | Idée clé | Lab |
 | --- | --- | --- | --- |
-| 3.1 | A01 Broken Access Control | IDOR, élévation horizontale/verticale | changer un `id` dans une requête |
-| 3.2 | A02 Cryptographic Failures | stockage, transport, hachage faible | casser un MD5 salé/non salé |
-| 3.3 | A03 Injection | SQLi, NoSQL, commande, template | SQLi union + aveugle |
+| 3.1 | [A01 Broken Access Control](01-broken-access-control.md) | IDOR, élévation horizontale/verticale | changer un `id` dans une requête |
+| 3.2 | [A02 Cryptographic Failures](02-cryptographic-failures.md) | stockage, transport, hachage faible | casser un MD5 non salé |
+| 3.3 | [A03 Injection](03-injection.md) | SQLi, NoSQL, commande, template | SQLi union + aveugle |
 | 3.4 | A04 Insecure Design | absence de contrôle métier | contourner une limite d'usage |
 | 3.5 | A05 Security Misconfiguration | en-têtes, CORS, debug, backups | `.git/` exposé |
 | 3.6 | A06 Vulnerable Components | dépendances obsolètes | `npm audit`, CVE connue |
@@ -26,6 +26,20 @@ dans un lab, puis proposer la contre-mesure côté code et côté configuration.
 | 3.8 | A08 Data Integrity Failures | désérialisation, CI/CD | JWT `alg:none` |
 | 3.9 | A09 Logging Failures | détection, journalisation | logs manquants sur une attaque |
 | 3.10 | A10 SSRF | requêtes serveur forgées | SSRF vers métadonnées internes |
+
+## Fiches de chapitre
+
+Même matrice que le module 02 : objectifs opérationnels, mécanisme et cause racine côté code,
+reconnaissance en CLI, exploitation pas à pas (avec les échecs), remédiation avant/après, puis un
+mini-serveur Flask + SQLite reproductible en local avec sa correction.
+
+| Chapitre | Fiche | État |
+| --- | --- | --- |
+| 3.1 A01 Broken Access Control | [01 — Broken Access Control](01-broken-access-control.md) | rédigée |
+| 3.2 A02 Cryptographic Failures | [02 — Cryptographic Failures](02-cryptographic-failures.md) | rédigée |
+| 3.3 A03 Injection | [03 — Injection](03-injection.md) | rédigée |
+
+Les chapitres 3.4 à 3.10 restent à rédiger.
 
 ## Méthode d'audit
 

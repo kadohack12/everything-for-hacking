@@ -26,7 +26,10 @@ cdacd5ed6800490958b2a03edcf07e1e903669b3d6a32d5caeca93a1c5d8a9fb  cours/02-Linux
 fdd6eddc8409fc055a400ada39c35713633c0c5d1bb01eb6779747227c8311cf  cours/02-Linux-Privilege-Escalation/11-labs-de-synthese.md
 c7228053db8c5a502ac0977a9402c7c481dde47ed2ec64955005d8ae6922910b  cours/02-Linux-Privilege-Escalation/README.md
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  cours/02-Linux-Privilege-Escalation/assets/.gitkeep
-b309cda3f63067cc8258b53c0e21654e354acfcef317cabf64d77f2dcaf107e1  cours/03-Web-OWASP/README.md
+d3d1b0bb84b90302c2e7b4b85b214acb4f89d387900c0544cd82de513868edf7  cours/03-Web-OWASP/01-broken-access-control.md
+61d851107f0cdc916341f68dc28425bcf8e581038cc48bdcf37382fca9c82614  cours/03-Web-OWASP/02-cryptographic-failures.md
+40f66e9c5284bc181b23cb279fbe62e8c56879a04df8c992036f5b2c00ee49d0  cours/03-Web-OWASP/03-injection.md
+6b99e1aa03612182b6d3117e5e44872a9d06c0bd39b618e1b7803dc9b5b54073  cours/03-Web-OWASP/README.md
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  cours/03-Web-OWASP/assets/.gitkeep
 3d6f921dbd706410cb2c034cc47d4f10385d71ab402865f32eefcf3f507b5707  cours/04-Reverse-Engineering-CLI/01-triage-et-analyse-statique.md
 a43286a183a11d5b0e37049df7fae696f2972c6b94bf70dbce9029ce1d2b2fab  cours/04-Reverse-Engineering-CLI/02-anatomie-elf-et-symboles.md
@@ -48,4 +51,4 @@ bce1cbd0586d615c16670aac292fe22ce55a737ffffd3200b830755f6884ffb0  cours/05-Pwnto
 37d46c03323acb47bf6d43e577f4b53ce83f7cb8695dc066ed18edb10eba06ba  cours/05-Pwntools/09-gdb-et-debug.md
 6b81f4f4bdd9daa7458024fa3eeed53822e003d16363932be7989e7fc8189064  cours/05-Pwntools/10-methode-et-gabarit.md
 f19924553d98d472d647df695eb6c494dd5eb5d1b8985a6562225aa30a948745  cours/05-Pwntools/README.md
-b06213ed398281859dc32f3928483cadad927c6d8416fc62ea6f87f39485937b  cours/README.md
+6583ade893167191e889ad734e49f2db7e16356a262a7df9af2578c00f6fb3c4  cours/README.md
