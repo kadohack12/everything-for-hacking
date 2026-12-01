@@ -7,7 +7,7 @@
 <p>
   <a href="https://kadohack12.github.io/everything-for-hacking/"><img alt="Site" src="https://img.shields.io/badge/site-en%20ligne-2ea44f"></a>
   <a href="https://github.com/kadohack12/everything-for-hacking/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/kadohack12/everything-for-hacking/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="writeups/README.md"><img alt="Writeups" src="https://img.shields.io/badge/writeups-83-blue"></a>
+  <a href="writeups/README.md"><img alt="Writeups" src="https://img.shields.io/badge/writeups-98-blue"></a>
   <a href="cours/README.md"><img alt="Cours" src="https://img.shields.io/badge/cours-5%20modules-orange"></a>
   <a href="LICENSE"><img alt="Licence" src="https://img.shields.io/badge/licence-CC%20BY--SA%204.0-lightgrey"></a>
   <a href="CONTRIBUTING.md"><img alt="PRs" src="https://img.shields.io/badge/PRs-bienvenues-brightgreen"></a>
@@ -23,7 +23,7 @@
 
 </div>
 
-> **TL;DR (EN)** — 83 French CTF writeups (TryHackMe, Hackropole/FCSC, King of the Hill, VulnHub,
+> **TL;DR (EN)** — 98 French CTF writeups (TryHackMe, Hackropole/FCSC, King of the Hill, VulnHub,
 > PortSwigger, PicoCTF) and 5 structured courses (networking & Wireshark, Linux privilege
 > escalation, OWASP Top 10, reverse engineering CLI, pwntools). Plain Markdown, auto-indexed,
 > CI-checked. Contributions welcome.
@@ -47,7 +47,7 @@ Trois principes :
 | --- | --- | --- |
 | [TryHackMe](writeups/tryhackme/README.md) | Rooms guidées, dont un **King of the Hill** avec la partie défensive | 3 rooms |
 | [Hackropole / FCSC](writeups/hackropole.fr/README.md) | Challenges crypto, web, reverse, pwn, forensics | 12 challenges |
-| [Autres plateformes](writeups/autres/README.md) | VulnHub, PortSwigger, PicoCTF, OverTheWire, CTFs (dont hackerlab Bénin 2026) | 68 challenges |
+| [Autres plateformes](writeups/autres/README.md) | VulnHub, PortSwigger, PicoCTF, OverTheWire, CTFs (hackerlab Bénin 2026, **L3m0nCTF 2026**) et défis perso | 83 challenges |
 | [Hack The Box](writeups/hackthebox/) | Section ouverte : **la place est libre** | 0 machine |
 | [Cours](cours/README.md) | Réseau (11 chapitres), Linux privesc, OWASP, reverse CLI, pwntools | 5 modules |
 
@@ -60,6 +60,11 @@ Trois principes :
 - **[Pwntools](cours/05-Pwntools/README.md)** — 10 chapitres : tubes, ELF, cyclic, ret2win,
   ret2libc, format strings, gabarit de solve.
 - **[Hackropole / FCSC](writeups/hackropole.fr/README.md)** — 12 challenges résolus, du crypto au pwn.
+- **[L3m0nCTF 2026 — Beginner](writeups/autres/l3m0nctf-2026-beginner/)** — 12 challenges résolus
+  (crypto, forensics, pwn, reverse), énoncé, concept et résolution pour chacun.
+- **[Défis personnels](writeups/autres/defis-personnels/)** — trois chaînes complètes :
+  IronVault (LCG + AES + reverse Rust), NANO-CORE (anti-debug, Ghidra/IDA),
+  Opération Shadow Archive (OSINT → web → forensics → reverse Go).
 
 ## Démarrer
 

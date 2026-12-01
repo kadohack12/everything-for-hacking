@@ -32,7 +32,7 @@ IGNORE_LINE = "secret-scan:ignore"
 IGNORE_FILE = "secret-scan:ignore-file"
 
 # Construits par concaténation pour que ce fichier ne se détecte pas lui-même.
-FLAG_PREFIXES = ("HTB", "THM", "FCSC", "CTF")
+FLAG_PREFIXES = ("HTB", "THM", "FCSC", "CTF", "L3m0n", "FLAG")
 FLAG_RE = re.compile(r"\b(" + "|".join(FLAG_PREFIXES) + r")\{([^}\n]{0,200})\}")
 PLACEHOLDER_RE = re.compile(r"^[\s.*_…<>/\\-]*$", re.IGNORECASE)
 PRIVATE_KEY_RE = re.compile("-----BEGIN " + r"(?:[A-Z0-9 ]+ )?PRIVATE KEY-----")

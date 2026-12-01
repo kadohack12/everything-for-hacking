@@ -97,6 +97,21 @@ auteurs signés, sous CC BY-SA 4.0. En cas de réutilisation, citer les auteurs 
 
 | Plateforme / CTF | Challenge | Catégorie | Difficulté | Auteur | Date | Writeup |
 | --- | --- | --- | --- | --- | --- | --- |
+| L3m0nCTF 2026 | Candy Shop Overflow | pwn | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/candy-shop/) |
+| L3m0nCTF 2026 | Gadget's Crackme | reverse | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/gadgets-crackme/) |
+| L3m0nCTF 2026 | Identity Crisis | forensics | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/identity-crisis/) |
+| Défi personnel | IronVault: Phantom Protocol | reverse | Hard | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](defis-personnels/iron-vault-phantom-protocol/) |
+| L3m0nCTF 2026 | Layers of the Onion | crypto | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/layers-of-the-onion/) |
+| L3m0nCTF 2026 | Magic Number | pwn | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/magic-number/) |
+| Défi personnel | NANO-CORE // Projet Sentinel | reverse | Insane | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](defis-personnels/nanocore-projet-sentinel/) |
+| Défi personnel | Opération Shadow Archive | misc | Medium | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](defis-personnels/shadow-archive/) |
+| L3m0nCTF 2026 | Overflowing Ooze | pwn | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/overflowing-ooze/) |
+| L3m0nCTF 2026 | Secret Decoder Ring | crypto | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/secret-decoder-ring/) |
+| L3m0nCTF 2026 | Snake Charmer | reverse | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/snake-charmer/) |
+| L3m0nCTF 2026 | Snapshot Secrets | forensics | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/snapshot-secrets/) |
+| L3m0nCTF 2026 | Strings Attached | reverse | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/strings-attached/) |
+| L3m0nCTF 2026 | Wiretap Whiskers | forensics | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/wiretap-whiskers/) |
+| L3m0nCTF 2026 | XOR Hero | crypto | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](l3m0nctf-2026-beginner/xor-hero/) |
 | HackerLab Benin 2026 (H4ckd4ne) | AIZEN · Fujiko Mine | web-crypto | — | [H4ckd4ne](https://github.com/H4ckd4ne) | 2026-11-20 | [Writeup](hackerlab-benin-2026-h4ckd4ne/aizen-fujiko-mine/) |
 | HackerLab Benin 2026 (H4ckd4ne) | AIZEN · Ishikawa Goemon | web-hsm | — | [H4ckd4ne](https://github.com/H4ckd4ne) | 2026-11-20 | [Writeup](hackerlab-benin-2026-h4ckd4ne/aizen-ishikawa-goemon/) |
 | HackerLab Benin 2026 (H4ckd4ne) | AIZEN · Vantage Hosting | web | — | [H4ckd4ne](https://github.com/H4ckd4ne) | 2026-11-20 | [Writeup](hackerlab-benin-2026-h4ckd4ne/aizen-vantage-hosting/) |
