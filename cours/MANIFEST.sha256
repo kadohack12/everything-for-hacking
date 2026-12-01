@@ -16,7 +16,11 @@ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  cours/01-Resea
 b7b6ae93a5ecbfef406bffa8ece80f54b38ec2f69e328378cd10b5930b9d32f6  cours/02-Linux-Privilege-Escalation/01-methodologie-enumeration.md
 dd1000c69a4d379d07c41160b80b161a02b2006834891c62ad51fd2043208048  cours/02-Linux-Privilege-Escalation/02-identite-et-permissions.md
 921085ff9801d50de517b979dda1afa24c137bef82c3d689823891f4658a33aa  cours/02-Linux-Privilege-Escalation/03-suid-sgid.md
-50edcdd83cf0cdc6e1c2474aeede75275a9304cd9883769943f726bbd24bf976  cours/02-Linux-Privilege-Escalation/README.md
+31574fe2354396b4af720465f847fe1f02865258f0b7cb7bdf98db148a576b6f  cours/02-Linux-Privilege-Escalation/04-capabilities.md
+38e651580ed6feb2dea237b812a26964d0d21274f668f02c886a36359c08209f  cours/02-Linux-Privilege-Escalation/05-taches-planifiees.md
+f2833e2de0f3049e4d9a0110dab8618c9e827b804a5a80bddca6139c47ab302d  cours/02-Linux-Privilege-Escalation/06-services-et-sockets.md
+08aaefc8895ca02703bf5dd97a95a0d5efd825f51378e113fcf394386dfd730b  cours/02-Linux-Privilege-Escalation/07-secrets-en-clair.md
+5055e68ea6abaf0e351d18b7444ba9d79ac82c6ad0e12d03f7f3a79c6b99db60  cours/02-Linux-Privilege-Escalation/README.md
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  cours/02-Linux-Privilege-Escalation/assets/.gitkeep
 b309cda3f63067cc8258b53c0e21654e354acfcef317cabf64d77f2dcaf107e1  cours/03-Web-OWASP/README.md
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  cours/03-Web-OWASP/assets/.gitkeep
@@ -40,4 +44,4 @@ bce1cbd0586d615c16670aac292fe22ce55a737ffffd3200b830755f6884ffb0  cours/05-Pwnto
 37d46c03323acb47bf6d43e577f4b53ce83f7cb8695dc066ed18edb10eba06ba  cours/05-Pwntools/09-gdb-et-debug.md
 6b81f4f4bdd9daa7458024fa3eeed53822e003d16363932be7989e7fc8189064  cours/05-Pwntools/10-methode-et-gabarit.md
 f19924553d98d472d647df695eb6c494dd5eb5d1b8985a6562225aa30a948745  cours/05-Pwntools/README.md
-9ccac19513b9757a04e3b11f7f0d95c9416cba7a98029a3e3af1abd784be475e  cours/README.md
+a849db21ce93875955f472388367aa4d7fc6eb13e55fb3a23d90e3e56f28c756  cours/README.md

@@ -18,7 +18,7 @@ Chaque module a son `README.md` (plan + notes) et un dossier `assets/` pour les 
 | # | Module | Objectif | Statut |
 | --- | --- | --- | --- |
 | 01 | [Réseau — Bases](01-Reseau-Bases/README.md) | Lire, comprendre et capturer du trafic (11 chapitres) | 🚧 En cours — 11 fiches rédigées, exercices et schémas à compléter |
-| 02 | [Linux — Privilege Escalation](02-Linux-Privilege-Escalation/README.md) | Passer d'un shell utilisateur à root | 🚧 En cours — 3 fiches sur 10 rédigées (2.1 à 2.3) |
+| 02 | [Linux — Privilege Escalation](02-Linux-Privilege-Escalation/README.md) | Passer d'un shell utilisateur à root | 🚧 En cours — 7 fiches sur 10 rédigées (2.1 à 2.7) |
 | 03 | [Web — OWASP](03-Web-OWASP/README.md) | Identifier et exploiter les 10 risques OWASP | ⬜ À venir — plan prêt, fiches à rédiger |
 | 04 | [Reverse Engineering — CLI](04-Reverse-Engineering-CLI/README.md) | Comprendre un binaire inconnu, sans interface graphique | ✅ Complet — 8 fiches avec exercices et sorties vérifiées |
 | 05 | [Pwntools](05-Pwntools/README.md) | Écrire un exploit complet : ROP, ret2libc, format strings | 🚧 En cours — 10 fiches rédigées, exercices à compléter sur 7 chapitres |
