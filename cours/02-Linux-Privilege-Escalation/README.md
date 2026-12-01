@@ -23,9 +23,9 @@ les mauvaises configurations. Savoir **quoi** énumérer, dans quel ordre, et po
 | 2.5 | [Tâches planifiées](05-taches-planifiees.md) | cron, timers systemd, PATH détourné | cron job root sur script utilisateur |
 | 2.6 | [Services & sockets](06-services-et-sockets.md) | unités systemd, sockets UNIX, droits | service root mal configuré |
 | 2.7 | [Secrets en clair](07-secrets-en-clair.md) | historique, clés SSH, configs, `.env` | grep ciblé |
-| 2.8 | Noyau & binaires | versions vulnérables, exploits publics | CVE de kernel en lab |
-| 2.9 | Conteneurs & namespaces | Docker socket, montages, `--privileged` | évasion d'un conteneur de test |
-| 2.10 | Persistance & traces | comment rester discret, nettoyer | journalctl / audit |
+| 2.8 | [Noyau & binaires](08-noyau-et-binaires.md) | versions vulnérables, exploits publics | triage d'une CVE noyau : version, patch, sonde |
+| 2.9 | [Conteneurs & namespaces](09-conteneurs-et-namespaces.md) | Docker socket, montages, `--privileged` | évasion d'un conteneur de test |
+| 2.10 | [Persistance & traces](10-persistance-et-traces.md) | persistance, horodatages, journaux | reconstituer une compromission |
 
 ## Fiches de chapitre
 
@@ -42,14 +42,24 @@ isolé avec sa correction.
 | 2.5 Tâches planifiées | [05 — Tâches planifiées](05-taches-planifiees.md) | rédigée |
 | 2.6 Services & sockets | [06 — Services et sockets](06-services-et-sockets.md) | rédigée |
 | 2.7 Secrets en clair | [07 — Secrets en clair](07-secrets-en-clair.md) | rédigée |
+| 2.8 Noyau & binaires | [08 — Noyau et binaires](08-noyau-et-binaires.md) | rédigée |
+| 2.9 Conteneurs & namespaces | [09 — Conteneurs et namespaces](09-conteneurs-et-namespaces.md) | rédigée |
+| 2.10 Persistance & traces | [10 — Persistance et traces](10-persistance-et-traces.md) | rédigée |
 
-Les chapitres 2.8 à 2.10 sont planifiés ci-dessus et restent à rédiger.
+Les dix fiches sont rédigées. Les trois parcours de synthèse annoncés ci-dessous sont regroupés dans
+[11 — Labs de synthèse](11-labs-de-synthese.md).
 
 ## Labs
 
-- **Lab A** — VM volontairement mal configurée (SUID + cron + sudo) : root en 3 étapes.
-- **Lab B** — conteneur `--privileged` : sortie vers l'hôte.
-- **Lab C** — énumération à l'aveugle : `linPEAS` puis validation manuelle de chaque piste.
+- **Lab A** — VM volontairement mal configurée (SUID + cron + sudo) : root en 3 étapes →
+  [Lab A](11-labs-de-synthese.md#lab-a--vm-mal-configurée--root-en-trois-étapes).
+- **Lab B** — conteneur `--privileged` : sortie vers l'hôte →
+  [Lab B](09-conteneurs-et-namespaces.md#lab--évasion-dun-conteneur-de-test).
+- **Lab C** — énumération à l'aveugle : `linPEAS` pour la contre-vérification, validation manuelle
+  de chaque piste → [Lab C](11-labs-de-synthese.md#lab-c--énumération-à-laveugle).
+
+La mise en place de chaque lab est dans la page liée ; chacune suppose un conteneur ou une VM
+jetable, jamais la machine hôte.
 
 ## Outils
 
