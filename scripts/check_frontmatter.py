@@ -40,8 +40,19 @@ EXPECTED_LAYOUT = {
     "hackthebox": ("Machines",),
     "tryhackme": ("Rooms",),
     "hackropole.fr": ("Challenges",),
+    "cylab-academy": ("Challenges",),
 }
 HACKROPOLE_CATEGORIES = {"crypto", "web", "reverse", "pwn", "forensics", "hardware", "misc"}
+CYLIB_CATEGORIES = {
+    "reverse-engineering",
+    "forensics",
+    "cryptography",
+    "web-exploitation",
+    "binary-exploitation",
+    "general-skills",
+    "artificial-intelligence",
+    "blockchain",
+}
 
 
 def validate(writeup, root: Path) -> list[str]:
@@ -90,7 +101,7 @@ def validate(writeup, root: Path) -> list[str]:
                 f"arborescence : attendu {writeup.platform}/{expected[0]}/<nom>/, "
                 f"trouvé {'/'.join(writeup.parts)}/"
             )
-        elif writeup.platform == "hackropole.fr":
+        elif writeup.platform in ("hackropole.fr", "cylab-academy"):
             if len(writeup.parts) != 3:
                 problems.append(
                     f"arborescence : attendu Challenges/<catégorie>/<nom>/, "
@@ -98,10 +109,11 @@ def validate(writeup, root: Path) -> list[str]:
                 )
             else:
                 category_dir = writeup.parts[1]
-                if category_dir not in HACKROPOLE_CATEGORIES:
+                allowed = HACKROPOLE_CATEGORIES if writeup.platform == "hackropole.fr" else CYLIB_CATEGORIES
+                if category_dir not in allowed:
                     problems.append(
                         f"catégorie « {category_dir} » inconnue "
-                        f"(attendu : {', '.join(sorted(HACKROPOLE_CATEGORIES))})"
+                        f"(attendu : {', '.join(sorted(allowed))})"
                     )
                 if writeup.category and writeup.category != category_dir:
                     problems.append(

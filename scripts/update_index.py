@@ -52,6 +52,14 @@ COLUMNS_BY_PLATFORM = {
         ("Date", "date"),
         ("Writeup", "link"),
     ],
+    "cylab-academy": [
+        ("Challenge", "title"),
+        ("Catégorie", "category"),
+        ("N°", "challenge"),
+        ("Auteur", "author"),
+        ("Date", "date"),
+        ("Writeup", "link"),
+    ],
     "autres": [
         ("Plateforme / CTF", "platform"),
         ("Challenge", "title"),

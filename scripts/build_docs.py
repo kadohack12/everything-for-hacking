@@ -100,11 +100,17 @@ def rewrite_links(directory: Path) -> int:
     return changed
 
 
+# Dossiers volumineux (imports en masse) : la navigation n'affiche que leur page
+# d'accueil, les pages restent construites et atteignables depuis les tables d'index.
+NAV_FLAT = {Path("writeups/cylab-academy")}
+
+
 def build_nav(directory: Path, rel: Path):
     """Retourne la liste des entrées de navigation d'un dossier."""
     index = directory / "index.md"
     children: list = []
-    for entry in sorted(directory.iterdir(), key=natural_key):
+    entries = [] if rel in NAV_FLAT else sorted(directory.iterdir(), key=natural_key)
+    for entry in entries:
         if entry.is_dir() and not is_skipped(entry) and entry.name != "assets":
             children.extend(build_nav(entry, rel / entry.name))
         elif entry.suffix == ".md" and entry.name != "index.md":
