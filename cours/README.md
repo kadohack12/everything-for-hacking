@@ -17,13 +17,13 @@ Chaque module a son `README.md` (plan + notes) et un dossier `assets/` pour les 
 
 | # | Module | Objectif | Statut |
 | --- | --- | --- | --- |
-| 01 | [Réseau — Bases](01-Reseau-Bases/README.md) | Lire, comprendre et capturer du trafic (11 chapitres) | ✅ terminé |
-| 02 | [Linux — Privilege Escalation](02-Linux-Privilege-Escalation/README.md) | Passer d'un shell utilisateur à root | 🚧 en cours |
-| 03 | [Web — OWASP](03-Web-OWASP/README.md) | Identifier et exploiter les 10 risques OWASP | 🚧 en cours |
-| 04 | [Reverse Engineering — CLI](04-Reverse-Engineering-CLI/README.md) | Comprendre un binaire inconnu, sans interface graphique | 🚧 en cours |
-| 05 | [Pwntools](05-Pwntools/README.md) | Écrire un exploit complet : ROP, ret2libc, format strings | ✅ terminé |
+| 01 | [Réseau — Bases](01-Reseau-Bases/README.md) | Lire, comprendre et capturer du trafic (11 chapitres) | 🚧 En cours — 11 fiches rédigées, exercices et schémas à compléter |
+| 02 | [Linux — Privilege Escalation](02-Linux-Privilege-Escalation/README.md) | Passer d'un shell utilisateur à root | ⬜ À venir — plan prêt, fiches à rédiger |
+| 03 | [Web — OWASP](03-Web-OWASP/README.md) | Identifier et exploiter les 10 risques OWASP | ⬜ À venir — plan prêt, fiches à rédiger |
+| 04 | [Reverse Engineering — CLI](04-Reverse-Engineering-CLI/README.md) | Comprendre un binaire inconnu, sans interface graphique | ✅ Complet — 8 fiches avec exercices et sorties vérifiées |
+| 05 | [Pwntools](05-Pwntools/README.md) | Écrire un exploit complet : ROP, ret2libc, format strings | 🚧 En cours — 10 fiches rédigées, exercices à compléter sur 7 chapitres |
 
-Légende : 🚧 en cours · ✅ terminé · ⬜ à venir
+Légende : ✅ complet · 🚧 en cours · ⬜ à venir
 
 ## Méthode de travail
 

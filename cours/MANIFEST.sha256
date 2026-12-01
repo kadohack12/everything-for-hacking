@@ -25,7 +25,7 @@ a56683047868da3011fbaf2c116c3bd53ba567a2faf0de8835538b792a07f67c  cours/04-Rever
 7c8eeb0a26bd792bd58f28d7295b6360d24b7de1976ecdc6e1e4c5824a861bc7  cours/04-Reverse-Engineering-CLI/06-decompilation-cli-patching-z3.md
 52b1b2c91ffbcd81b7ed1397f93de6a45c9872989c22f043db066c695cce8d2d  cours/04-Reverse-Engineering-CLI/07-anti-analyse-et-obfuscation.md
 d6f32323b24bb2792be4523dae7a6dd8c7bb10fd0da984b3efacf4f43f1e14ea  cours/04-Reverse-Engineering-CLI/08-methodologie-crackme-et-autres-formats.md
-adb5e5ae929e988025af25a0ac8b5ea87299a58fc6ed6ad48a3b854700a41fbe  cours/04-Reverse-Engineering-CLI/README.md
+cd4dc237e0115c1bcbc171ca35dd7472aa41b59484735d34c794fed53791b4a4  cours/04-Reverse-Engineering-CLI/README.md
 72a1fe60899a37c2688114729340835709f4ae05de92c6edca013651171fa082  cours/05-Pwntools/01-installation-et-contexte.md
 6beae194435d8d2790d0b4d925ffc4d9e58a0b830c118f1f16eddd1b11ce282f  cours/05-Pwntools/02-tubes-process-et-remote.md
 dddee983fda1b1c1afcf80de3bcb3f7216546e8d26bd2c749ec96f02a7452e17  cours/05-Pwntools/03-elf-symboles-et-protections.md
@@ -37,4 +37,4 @@ bce1cbd0586d615c16670aac292fe22ce55a737ffffd3200b830755f6884ffb0  cours/05-Pwnto
 37d46c03323acb47bf6d43e577f4b53ce83f7cb8695dc066ed18edb10eba06ba  cours/05-Pwntools/09-gdb-et-debug.md
 6b81f4f4bdd9daa7458024fa3eeed53822e003d16363932be7989e7fc8189064  cours/05-Pwntools/10-methode-et-gabarit.md
 f19924553d98d472d647df695eb6c494dd5eb5d1b8985a6562225aa30a948745  cours/05-Pwntools/README.md
-815deaa86a95bd96c84a5ce01f795bcb62019d7d41abd7bac973d3b31d0cdb8a  cours/README.md
+2b9799d783dfedfb25544eb5950d74e1baf62fd6c5a52f95556f7166504e89b0  cours/README.md

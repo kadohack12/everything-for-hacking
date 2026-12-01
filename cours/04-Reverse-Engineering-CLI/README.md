@@ -138,8 +138,8 @@ sudo apt install -y rizin        # ou : git clone https://github.com/rizinorg/ri
 | --- | --- | --- | --- |
 | 4.1 | [Triage et analyse statique de base](01-triage-et-analyse-statique.md) | `file`, `strings`, `xxd`, `binwalk`, `upx` — ne pas exécuter | trier un binaire et trouver une chaîne cachée |
 | 4.2 | [Anatomie ELF et inspection des symboles](02-anatomie-elf-et-symboles.md) | en-tête, segments, sections, `nm`, stripped vs statique | comparer 3 compilations du même code |
-| 4.3 | Assembleur x86-64 appliqué au reverse | registres, conventions d'appel, comparaisons, boucles | lire la fonction `check` à la main |
-| 4.4 | Désassemblage et graphe en CLI | `r2`/`rizin`, `afl`, `pdf`, `VV`, renommage, xrefs | cartographier un crackme dans r2 |
+| 4.3 | [Assembleur x86-64 appliqué au reverse](03-assembleur-x86-64.md) | registres, conventions d'appel, comparaisons, boucles | lire la fonction `check` à la main |
+| 4.4 | [Désassemblage et graphe en CLI](04-desassemblage-radare2-rizin.md) | `r2`/`rizin`, `afl`, `pdf`, `VV`, renommage, xrefs | cartographier un crackme dans r2 |
 | 4.5 | [Analyse dynamique et débogage CLI](05-analyse-dynamique-gdb-strace.md) | `strace`, `ltrace`, `gdb` en `-batch`, watchpoints, PIE, patch en mémoire | retrouver le mot de passe en mémoire |
 | 4.6 | [Décompilation, patching et solveurs](06-decompilation-cli-patching-z3.md) | `pdc`/`pdg`, `r2 -w`, `patchelf`, `r2pipe`, `z3`, `angr` | patcher un test et résoudre par z3 |
 | 4.7 | [Anti-debug, binaires strippés et obfuscation](07-anti-analyse-et-obfuscation.md) | `ptrace`, `TracerPid`, `LD_PRELOAD`, XOR, stack strings, code mort, UPX, patch | désosser un binaire qui se défend |
