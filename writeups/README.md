@@ -67,6 +67,7 @@ PicoCTF, PortSwigger, OverTheWire, VulnHub, CTFs archivés… Voir
 
 | Plateforme / CTF | Challenge | Catégorie | Difficulté | Auteur | Date | Writeup |
 | --- | --- | --- | --- | --- | --- | --- |
+| Root-Me | Opération Icare — Armée de l'air et de l'espace | forensics | Hard | [kadohack12](https://github.com/kadohack12) | 2026-12-07 | [Writeup](autres/root-me/operation-icare/) |
 | L3m0nCTF 2026 | Candy Shop Overflow | pwn | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](autres/l3m0nctf-2026-beginner/candy-shop/) |
 | L3m0nCTF 2026 | Gadget's Crackme | reverse | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](autres/l3m0nctf-2026-beginner/gadgets-crackme/) |
 | L3m0nCTF 2026 | Identity Crisis | forensics | Easy | [kadohack12](https://github.com/kadohack12) | 2026-12-01 | [Writeup](autres/l3m0nctf-2026-beginner/identity-crisis/) |
