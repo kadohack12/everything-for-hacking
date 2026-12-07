@@ -22,7 +22,7 @@ status: published
 Mission « espace » de Root-Me : une chaîne de compromission de la chaîne de déploiement d'un
 segment sol satellite. Le scénario est entièrement fictif (domaine `.aae`, adresses
 `192.0.2.0/24`, `198.51.100.0/24` et `203.0.113.0/24`, réservées à la documentation). Aucune cible
-réelle n'a été contactée : tout l'analyse se fait sur les artefacts fournis.
+réelle n'a été contactée : toute l'analyse se fait sur les artefacts fournis.
 
 ## Sommaire
 

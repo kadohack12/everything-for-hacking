@@ -15,7 +15,7 @@ et ses captures dans `assets/`.
 | --- | --- |
 | PicoCTF | **Tout CTF encore en cours** |
 | PortSwigger Web Security Academy | Toute plateforme qui **interdit la publication** de solutions |
-| OverTheWire (Bandit, Natas, Leviathan…) | Root-Me (ses règles interdisent la publication de solutions) |
+| OverTheWire (Bandit, Natas, Leviathan…) | Root-Me, **sauf demande explicite du mainteneur** (ses règles interdisent la publication de solutions) |
 | VulnHub | Flags d'épreuves encore ouvertes |
 | CTFs archivés : 404CTF, épreuves terminées de CTFtime… | Cibles réelles, contenu illégal |
 
@@ -24,7 +24,9 @@ Deux règles, et elles suffisent :
 1. **L'épreuve doit être terminée.** Un CTF en cours, c'est du spoil pour les joueurs qui planchent
    encore — même si le challenge est public.
 2. **Les règles de la plateforme priment.** Si elle interdit la publication de solutions
-   (Root-Me), le writeup n'a pas sa place ici, même après la clôture de l'épreuve.
+   (Root-Me), le writeup n'a pas sa place ici, même après la clôture de l'épreuve. Seule exception :
+   une publication demandée nommément par le mainteneur, qui en porte alors la responsabilité — le
+   writeup est accepté tel quel, sans que la règle générale change pour les contributions.
 
 Un doute sur un cas limite ? Ouvre une issue **Suggérer un writeup ou un cours** avant de rédiger,
 plutôt que de découvrir le refus en review.
